@@ -1,0 +1,3 @@
+import records from '../content/businesses.json';import events from '../content/events.json';import residences from '../content/residences.json';import landmarks from '../content/landmarks.json';
+export type Business={name:string;slug:string;category:string;subcategory:string;description:string;address:string|null;suite:string|null;phone:string|null;website:string|null;status:string;hours:Record<string,string>|null;reservation:string|null;menu:string|null;featured:boolean;lastVerified:string|null};
+export const businesses:Business[]=records as Business[];export {events,residences,landmarks};export const visibleBusinesses=businesses.filter(b=>b.status!=='closed');
