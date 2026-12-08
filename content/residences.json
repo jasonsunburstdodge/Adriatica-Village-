@@ -1,0 +1,30 @@
+[
+  {
+    "name": "George Fuller Custom Homes",
+    "type": "Custom homes",
+    "confirmed": false,
+    "website": null,
+    "tour": null
+  },
+  {
+    "name": "Bell Tower Flats",
+    "type": "Apartments",
+    "confirmed": false,
+    "website": null,
+    "tour": null
+  },
+  {
+    "name": "Bell Tower Reserve",
+    "type": "TK",
+    "confirmed": false,
+    "website": null,
+    "tour": null
+  },
+  {
+    "name": "Harbor at Adriatica",
+    "type": "Condominiums",
+    "confirmed": false,
+    "website": null,
+    "tour": null
+  }
+]

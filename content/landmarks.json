@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Bell tower",
+    "description": "Modeled on a bell tower in Supetar.",
+    "coordinates": null
+  },
+  {
+    "name": "Bella Donna Chapel",
+    "description": "A wedding chapel on its own island in the lake.",
+    "coordinates": null
+  },
+  {
+    "name": "Riva Harbor",
+    "description": "Offices, shops, restaurants and condominiums on the lake. The chapel sits on one of its islands.",
+    "coordinates": null
+  },
+  {
+    "name": "The Promise",
+    "description": "A dove holding an olive branch at the center of a small fountain.",
+    "coordinates": null
+  },
+  {
+    "name": "Lake trail",
+    "description": "Runs along the lake and links to McKinney's trail system.",
+    "coordinates": null
+  }
+]

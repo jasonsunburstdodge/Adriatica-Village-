@@ -1,0 +1,46 @@
+[
+  {
+    "title": "Live music at Zin Zen Wine Bistro",
+    "slug": "live-music-at-zin-zen-wine-bistro",
+    "category": "Music",
+    "recurrence": "Weekly, Thursday to Saturday",
+    "venue": "Zin Zen Wine Bistro",
+    "start": null,
+    "end": null,
+    "price": null,
+    "ticket": null
+  },
+  {
+    "title": "Concerts at The Sanctuary",
+    "slug": "concerts-at-the-sanctuary",
+    "category": "Music",
+    "recurrence": null,
+    "venue": "The Sanctuary McKinney",
+    "start": null,
+    "end": null,
+    "price": null,
+    "ticket": null
+  },
+  {
+    "title": "Christmas in Adriatica",
+    "slug": "christmas-in-adriatica",
+    "category": "Seasonal",
+    "recurrence": null,
+    "venue": "Adriatica Village",
+    "start": null,
+    "end": null,
+    "price": null,
+    "ticket": null
+  },
+  {
+    "title": "Wine Walk",
+    "slug": "wine-walk",
+    "category": "Community",
+    "recurrence": null,
+    "venue": "Adriatica Village",
+    "start": null,
+    "end": null,
+    "price": null,
+    "ticket": null
+  }
+]
