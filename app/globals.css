@@ -17,6 +17,8 @@
 @media(min-width:768px){.photo-hero.home{align-content:start;min-height:68.4vw;padding-block:32px 48px}.photo-hero.home img{object-position:center top}.photo-hero.home .wrap{max-width:44vw;margin-left:0;margin-right:auto}.photo-hero.home .eyebrow{margin-block:0 8px}.photo-hero.home h1{margin:0;max-width:none;font-size:clamp(44px,3.4vw,62px);line-height:1.05}.photo-hero.home .lead{margin-block:10px 0;max-width:none}.photo-hero.home .actions{margin-top:14px}.photo-hero.home::after{background:linear-gradient(180deg,rgba(30,46,68,.76) 0%,rgba(30,46,68,.48) 14%,rgba(30,46,68,.1) 30%,rgba(30,46,68,0) 46%)}}
 .hero-title,.hero-cta{display:contents}
 .placeholder.limited{width:100%;max-width:var(--shot-max);margin-inline:auto;aspect-ratio:var(--ratio)}
+@media(min-width:1200px){.grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:768px) and (max-width:1199px){.grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:1024px){.split{grid-template-columns:minmax(0,540px) minmax(0,1fr);gap:96px;align-items:center}}
 @media(max-width:1023px){.split{grid-template-columns:1fr;gap:32px}}
 .split .photographed,.tile .photographed,.band .photographed,.card .photographed{aspect-ratio:3/2;width:min(100%,540px);max-width:540px;margin-inline:auto;border-radius:2px;box-shadow:none;outline:1px solid rgba(30,46,68,.16);outline-offset:-1px}
