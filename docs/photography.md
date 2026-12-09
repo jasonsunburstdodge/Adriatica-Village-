@@ -1,0 +1,3 @@
+# Concept photography
+
+The user authorized provisional use of photographs from the existing website and Google listing for concept review. The current import manifest contains original website photographs only. Google listing image URLs were not available for reliable import. Build-time download converts originals to descriptively named WebP files without embedded EXIF. Source descriptions come from the supplied brief; final visual and rights review is outstanding. Do not represent generic village scenes as individual businesses. Confirm permissions and replace low-resolution originals before launch.

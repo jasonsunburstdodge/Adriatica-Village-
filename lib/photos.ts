@@ -1,0 +1,19 @@
+import photos from '../content/photography.json';export function photoFor(caption:string){const c=caption.toLowerCase();let name:string|undefined;
+if(c.includes('static village map'))name='adriatica-village-aerial-lake';
+else if(c.includes('bell tower and terracotta roofs'))name='adriatica-village-harbor-chapel-panorama';
+else if(c.includes('bell tower and village from the air'))name='adriatica-village-bell-tower-sunset';
+else if(c.includes('chapel')&&!c.includes('wedding ceremony'))name='bella-donna-chapel-island';
+else if(c.includes('sanctuary')||c.includes('reception ballroom'))name='the-sanctuary-mckinney-reception-ballroom';
+else if(c.includes('reception table'))name='the-sanctuary-mckinney-reception-table';
+else if(c.includes('wedding cake'))name='the-sanctuary-mckinney-wedding-cake';
+else if(c.includes('stone lane, ironwork'))name='adriatica-village-arcade-iron-balconies';
+else if(c.includes('stone lane'))name='adriatica-village-stone-lane-lanterns';
+else if(c.includes('table')&&(c.includes('lake')||c.includes('water')))name='adriatica-village-restaurant-courtyard';
+else if(c.includes('residential street'))name='adriatica-village-residential-lane';
+else if(c.includes('boutique interior'))name='adriatica-village-shops-dusk';
+else if(c.includes('holiday lights'))name='adriatica-village-shops-dusk';
+else if(c.includes('bell tower in adriatica'))name='adriatica-village-bell-tower';
+else if(c.includes('riva harbor'))name='adriatica-village-harbor-chapel-panorama';
+else if(c.includes('the promise'))name='adriatica-village-the-promise-fountain';
+else if(c.includes('lake trail'))name='adriatica-village-lakeside-villas-golden-hour';
+return photos.find(p=>p.name===name)}
