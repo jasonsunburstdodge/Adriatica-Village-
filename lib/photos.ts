@@ -1,4 +1,17 @@
-import photos from '../content/photography.json';export function photoFor(caption:string){const c=caption.toLowerCase();let name:string|undefined;
+import photos from '../content/photography.json';import supplied from '../content/supplied-photos.json';import available from '../content/available-photos.json';
+const local=(slug:string)=>supplied.find(p=>p.name==='adriatica-village-'+slug+'-mckinney-texas'&&(available as string[]).includes(p.name));export function photoFor(caption:string){const c=caption.toLowerCase();let name:string|undefined;let chosen;
+if(c.includes('bell tower and terracotta roofs'))chosen=local('aerial-harbor-hero');
+else if(c.includes('stone lane, ironwork'))chosen=local('limestone-harbor-architecture');
+else if(c.includes('a table on the water'))chosen=local('waterfront-dining-terrace-night');
+else if(c.includes('table set for dinner'))chosen=local('bell-tower-dining-patio-night');
+else if(c.includes('chapel')&&!c.includes('couple crossing')&&!c.includes('wedding ceremony'))chosen=local('bella-donna-chapel-lake-reflection');
+else if(c.includes('residential street, golden hour'))chosen=local('residential-stone-street');
+else if(c.includes('residential street and home exteriors'))chosen=local('residential-village-street-elevated');
+else if(c.includes('stone lanes and arches'))chosen=local('covered-stone-archway');
+else if(c.includes('lake trail'))chosen=local('lakeside-walking-path');
+else if(c.includes('riva harbor'))chosen=local('terraced-waterfront-lawn');
+else if(c.includes('commercial architecture'))chosen=local('commercial-stone-buildings-bell-tower');
+if(chosen)return chosen;
 if(c.includes('static village map'))name='adriatica-village-aerial-lake-mckinney-texas';
 else if(c.includes('bell tower and terracotta roofs'))name='adriatica-village-harbor-chapel-panorama-mckinney-texas';
 else if(c.includes('bell tower and village from the air'))name='adriatica-village-bell-tower-sunset-mckinney-texas';
@@ -16,4 +29,4 @@ else if(c.includes('bell tower in adriatica'))name='adriatica-village-bell-tower
 else if(c.includes('riva harbor'))name='adriatica-village-harbor-chapel-panorama-mckinney-texas';
 else if(c.includes('the promise'))name='adriatica-village-the-promise-fountain-mckinney-texas';
 else if(c.includes('lake trail'))name='adriatica-village-lakeside-villas-golden-hour-mckinney-texas';
-return photos.find(p=>p.name===name)}
+return photos.find(p=>p.name===name&&(available as string[]).includes(p.name))}
