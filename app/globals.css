@@ -118,3 +118,17 @@ footer{border-top:1px solid var(--color-brass)}
 .ref-closing-copy h2{color:inherit;margin:0;font-size:clamp(40px,5vw,76px)}
 @media(max-width:767px){.ref-hero-photo{aspect-ratio:16/10}.ref-hero-copy,.ref-closing-copy{padding:42px 22px 48px}.ref-hero-copy h1{font-size:clamp(40px,9vw,64px)}.ref-container{width:calc(100% - 40px)}.ref-story{grid-template-columns:1fr 1fr;gap:14px}.ref-story-copy h2{font-size:clamp(25px,6vw,38px);margin-bottom:12px}.ref-story-copy p{font-size:14px;margin-bottom:12px}.ref-text-link{font-size:10px;letter-spacing:0}.ref-experience-grid{gap:28px 16px}.ref-experience h3{font-size:clamp(25px,6vw,38px);margin-top:12px}.ref-closing-photo{aspect-ratio:16/10}.ref-intro-heading h2,.ref-experiences h2{font-size:clamp(36px,8vw,52px)}}
 @media(prefers-reduced-motion:reduce){.ref-experience-photo img{transition:none}}
+
+/* Centered two-tier reference navigation */
+.header.ref-header{position:relative;background:#243D36;color:#F5F1E8;border:0}
+.ref-header-inner{max-width:1400px;margin:auto;padding:24px clamp(20px,5vw,72px) 0}
+.ref-brand-row{display:grid;grid-template-columns:48px 1fr 48px;align-items:center;padding-bottom:22px;border-bottom:1px solid #A88B55}
+.ref-brand{font-family:var(--font-manrope),sans-serif;text-align:center;letter-spacing:.23em;font-weight:600;font-size:clamp(24px,4vw,46px);line-height:1.1;text-decoration:none;color:inherit}
+.ref-brand small{display:block;color:#D6C8B2;font-size:clamp(11px,1.4vw,16px);letter-spacing:.32em;margin-top:9px;font-weight:400}
+.ref-menu-icon,.ref-location{display:grid;place-items:center;background:transparent;border:0;color:inherit;padding:0;min-height:44px;min-width:44px;text-decoration:none}
+.ref-menu-icon:hover,.ref-location:hover,.ref-brand:hover{background:transparent;color:inherit}
+.ref-primary-nav{display:flex;justify-content:center;align-items:center;gap:clamp(18px,5vw,75px);padding:18px 0}
+.ref-primary-nav a{font-size:clamp(13px,1.5vw,17px);white-space:nowrap;text-decoration:none;color:inherit}
+.ref-primary-nav a:hover,.ref-primary-nav a[aria-current=page]{text-decoration:underline;text-decoration-color:#A88B55;text-underline-offset:6px}
+.ref-header dialog .wordmark{color:#F5F1E8}
+@media(max-width:767px){.ref-header-inner{padding:20px 18px 0}.ref-brand-row{padding-bottom:18px;grid-template-columns:36px 1fr 36px}.ref-brand{font-size:clamp(20px,6vw,32px)}.ref-primary-nav{justify-content:space-between;gap:5px;padding:16px 0}.ref-primary-nav a{font-size:clamp(11px,3.1vw,14px)}.ref-menu-icon,.ref-location{min-width:36px}}
